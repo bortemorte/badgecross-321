@@ -1,5 +1,7 @@
 # BadgeCross 321
 
+**English** · [Türkçe](./README.tr.md)
+
 > A browser-based football knowledge & connection game built on the **3-2-1** concept.
 
 BadgeCross 321 challenges players to link two clubs through the footballers who have worn both shirts. Pick a difficulty, get a pair of crests, and name the players who connect them.
