@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "real_madrid",
+    "name": "Real Madrid CF",
+    "shortName": "RMA",
+    "league": "La Liga",
+    "country": "Spain",
+    "tier": "easy",
+    "starRating": 5.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg"
+  },
+  {
+    "id": "barcelona",
+    "name": "FC Barcelona",
+    "shortName": "BAR",
+    "league": "La Liga",
+    "country": "Spain",
+    "tier": "easy",
+    "starRating": 5.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg"
+  },
+  {
+    "id": "atletico_madrid",
+    "name": "Atlético Madrid",
+    "shortName": "ATM",
+    "league": "La Liga",
+    "country": "Spain",
+    "tier": "easy",
+    "starRating": 4.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/f/f9/Atletico_Madrid_Logo_2024.svg"
+  },
+  {
+    "id": "man_city",
+    "name": "Manchester City",
+    "shortName": "MCI",
+    "league": "Premier League",
+    "country": "England",
+    "tier": "easy",
+    "starRating": 5.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/e/eb/Manchester_City_FC_badge.svg"
+  },
+  {
+    "id": "arsenal",
+    "name": "Arsenal",
+    "shortName": "ARS",
+    "league": "Premier League",
+    "country": "England",
+    "tier": "easy",
+    "starRating": 5.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/5/53/Arsenal_FC.svg"
+  },
+  {
+    "id": "liverpool",
+    "name": "Liverpool",
+    "shortName": "LIV",
+    "league": "Premier League",
+    "country": "England",
+    "tier": "easy",
+    "starRating": 5.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/0/0c/Liverpool_FC.svg"
+  },
+  {
+    "id": "chelsea",
+    "name": "Chelsea",
+    "shortName": "CHE",
+    "league": "Premier League",
+    "country": "England",
+    "tier": "easy",
+    "starRating": 4.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/c/cc/Chelsea_FC.svg"
+  },
+  {
+    "id": "man_united",
+    "name": "Manchester United",
+    "shortName": "MUN",
+    "league": "Premier League",
+    "country": "England",
+    "tier": "easy",
+    "starRating": 4.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg"
+  },
+  {
+    "id": "bayern",
+    "name": "FC Bayern Munich",
+    "shortName": "FCB",
+    "league": "Bundesliga",
+    "country": "Germany",
+    "tier": "easy",
+    "starRating": 5.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/FC_Bayern_M%C3%BCnchen_logo_%282024%29.svg"
+  },
+  {
+    "id": "dortmund",
+    "name": "Borussia Dortmund",
+    "shortName": "BVB",
+    "league": "Bundesliga",
+    "country": "Germany",
+    "tier": "easy",
+    "starRating": 4.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Borussia_Dortmund_logo.svg"
+  },
+  {
+    "id": "psg",
+    "name": "Paris Saint-Germain",
+    "shortName": "PSG",
+    "league": "Ligue 1",
+    "country": "France",
+    "tier": "easy",
+    "starRating": 5.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/a/a7/Paris_Saint-Germain_F.C..svg"
+  },
+  {
+    "id": "inter",
+    "name": "Inter Milan",
+    "shortName": "INT",
+    "league": "Serie A",
+    "country": "Italy",
+    "tier": "easy",
+    "starRating": 4.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/FC_Internazionale_Milano_2021.svg"
+  },
+  {
+    "id": "juventus",
+    "name": "Juventus",
+    "shortName": "JUV",
+    "league": "Serie A",
+    "country": "Italy",
+    "tier": "easy",
+    "starRating": 4.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg"
+  },
+  {
+    "id": "milan",
+    "name": "AC Milan",
+    "shortName": "MIL",
+    "league": "Serie A",
+    "country": "Italy",
+    "tier": "easy",
+    "starRating": 4.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Logo_of_AC_Milan.svg"
+  },
+  {
+    "id": "napoli",
+    "name": "SSC Napoli",
+    "shortName": "NAP",
+    "league": "Serie A",
+    "country": "Italy",
+    "tier": "easy",
+    "starRating": 4.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/SSC_Napoli_2025_%28white_and_azure%29.svg"
+  },
+  {
+    "id": "tottenham",
+    "name": "Tottenham Hotspur",
+    "shortName": "TOT",
+    "league": "Premier League",
+    "country": "England",
+    "tier": "medium",
+    "starRating": 4.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/b/b4/Tottenham_Hotspur.svg"
+  },
+  {
+    "id": "leverkusen",
+    "name": "Bayer 04 Leverkusen",
+    "shortName": "B04",
+    "league": "Bundesliga",
+    "country": "Germany",
+    "tier": "medium",
+    "starRating": 4.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/5/59/Bayer_04_Leverkusen_logo.svg"
+  },
+  {
+    "id": "roma",
+    "name": "AS Roma",
+    "shortName": "ROM",
+    "league": "Serie A",
+    "country": "Italy",
+    "tier": "medium",
+    "starRating": 4.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/f/f7/AS_Roma_logo_%282017%29.svg"
+  },
+  {
+    "id": "sevilla",
+    "name": "Sevilla FC",
+    "shortName": "SEV",
+    "league": "La Liga",
+    "country": "Spain",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/3/3b/Sevilla_FC_logo.svg"
+  },
+  {
+    "id": "marseille",
+    "name": "Olympique de Marseille",
+    "shortName": "OM",
+    "league": "Ligue 1",
+    "country": "France",
+    "tier": "medium",
+    "starRating": 4.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Olympique_de_Marseille_2026_logo.svg"
+  },
+  {
+    "id": "lyon",
+    "name": "Olympique Lyonnais",
+    "shortName": "OL",
+    "league": "Ligue 1",
+    "country": "France",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/1/1c/Olympique_Lyonnais_logo.svg"
+  },
+  {
+    "id": "monaco",
+    "name": "AS Monaco",
+    "shortName": "ASM",
+    "league": "Ligue 1",
+    "country": "France",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/c/cf/LogoASMonacoFC2021.svg"
+  },
+  {
+    "id": "ajax",
+    "name": "AFC Ajax",
+    "shortName": "AJA",
+    "league": "Eredivisie",
+    "country": "Netherlands",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Logo_AFC_Ajax_%281928-1991%2C_2025-%29.png"
+  },
+  {
+    "id": "psv",
+    "name": "PSV Eindhoven",
+    "shortName": "PSV",
+    "league": "Eredivisie",
+    "country": "Netherlands",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/0/05/PSV_Eindhoven.svg"
+  },
+  {
+    "id": "feyenoord",
+    "name": "Feyenoord",
+    "shortName": "FEY",
+    "league": "Eredivisie",
+    "country": "Netherlands",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Feyenoord_logo_since_2024.svg"
+  },
+  {
+    "id": "benfica",
+    "name": "SL Benfica",
+    "shortName": "SLB",
+    "league": "Primeira Liga",
+    "country": "Portugal",
+    "tier": "medium",
+    "starRating": 4.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/a/a2/SL_Benfica_logo.svg"
+  },
+  {
+    "id": "porto",
+    "name": "FC Porto",
+    "shortName": "FCP",
+    "league": "Primeira Liga",
+    "country": "Portugal",
+    "tier": "medium",
+    "starRating": 4.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/f/f1/FC_Porto.svg"
+  },
+  {
+    "id": "sporting_cp",
+    "name": "Sporting CP",
+    "shortName": "SCP",
+    "league": "Primeira Liga",
+    "country": "Portugal",
+    "tier": "medium",
+    "starRating": 4.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/9/97/Sporting_Clube_de_Portugal_logo_%282026%29.svg"
+  },
+  {
+    "id": "club_brugge",
+    "name": "Club Brugge",
+    "shortName": "CLU",
+    "league": "Belgian Pro League",
+    "country": "Belgium",
+    "tier": "medium",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/d/d0/Club_Brugge_KV_logo.svg"
+  },
+  {
+    "id": "galatasaray",
+    "name": "Galatasaray",
+    "shortName": "GS",
+    "league": "Süper Lig",
+    "country": "Turkey",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Galatasaray_S.K._Logo_2026_5-stars.svg"
+  },
+  {
+    "id": "fenerbahce",
+    "name": "Fenerbahçe",
+    "shortName": "FB",
+    "league": "Süper Lig",
+    "country": "Turkey",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/3/39/Fenerbah%C3%A7e.svg"
+  },
+  {
+    "id": "besiktas",
+    "name": "Beşiktaş",
+    "shortName": "BJK",
+    "league": "Süper Lig",
+    "country": "Turkey",
+    "tier": "medium",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/BesiktasJK-Logo.svg"
+  },
+  {
+    "id": "celtic",
+    "name": "Celtic",
+    "shortName": "CEL",
+    "league": "Scottish Premiership",
+    "country": "Scotland",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/7/71/Celtic_FC_crest.svg"
+  },
+  {
+    "id": "shakhtar",
+    "name": "Shakhtar Donetsk",
+    "shortName": "SHK",
+    "league": "Ukrainian Premier League",
+    "country": "Ukraine",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/a/a1/FC_Shakhtar_Donetsk.svg"
+  },
+  {
+    "id": "salzburg",
+    "name": "Red Bull Salzburg",
+    "shortName": "RBS",
+    "league": "Austrian Bundesliga",
+    "country": "Austria",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/7/77/FC_Red_Bull_Salzburg_logo.svg"
+  },
+  {
+    "id": "zenit",
+    "name": "Zenit Saint Petersburg",
+    "shortName": "ZEN",
+    "league": "Russian Premier League",
+    "country": "Russia",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/e/eb/FC_Zenit_Saint_Petersburg_crest.svg"
+  },
+  {
+    "id": "spartak_moscow",
+    "name": "Spartak Moscow",
+    "shortName": "SPA",
+    "league": "Russian Premier League",
+    "country": "Russia",
+    "tier": "hard",
+    "starRating": 2.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/9/93/FC_Spartak_Moscow_crest.svg"
+  },
+  {
+    "id": "cska_moscow",
+    "name": "CSKA Moscow",
+    "shortName": "CSK",
+    "league": "Russian Premier League",
+    "country": "Russia",
+    "tier": "hard",
+    "starRating": 2.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/2/26/PFK_CSKA_Logo.svg"
+  },
+  {
+    "id": "al_nassr",
+    "name": "Al-Nassr",
+    "shortName": "NAS",
+    "league": "Saudi Pro League",
+    "country": "Saudi Arabia",
+    "tier": "hard",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Nassr_FC_Logo.svg"
+  },
+  {
+    "id": "al_hilal",
+    "name": "Al-Hilal",
+    "shortName": "HIL",
+    "league": "Saudi Pro League",
+    "country": "Saudi Arabia",
+    "tier": "hard",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Al_Hilal_SFC_Logo.svg"
+  },
+  {
+    "id": "al_ittihad",
+    "name": "Al-Ittihad",
+    "shortName": "ITT",
+    "league": "Saudi Pro League",
+    "country": "Saudi Arabia",
+    "tier": "hard",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/8/87/Al-Ittihad_Club_%28Jeddah%29_logo.svg"
+  },
+  {
+    "id": "al_ahli",
+    "name": "Al-Ahli",
+    "shortName": "AHL",
+    "league": "Saudi Pro League",
+    "country": "Saudi Arabia",
+    "tier": "hard",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/4/45/Al_Ahli_Saudi_FC_logo.svg"
+  },
+  {
+    "id": "inter_miami",
+    "name": "Inter Miami CF",
+    "shortName": "MIA",
+    "league": "MLS",
+    "country": "USA",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/5/5c/Inter_Miami_CF_logo.svg"
+  },
+  {
+    "id": "la_galaxy",
+    "name": "LA Galaxy",
+    "shortName": "LAG",
+    "league": "MLS",
+    "country": "USA",
+    "tier": "hard",
+    "starRating": 2.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Los_Angeles_Galaxy_logo.svg"
+  },
+  {
+    "id": "santos",
+    "name": "Santos FC",
+    "shortName": "SAN",
+    "league": "Brasileirão Série A",
+    "country": "Brazil",
+    "tier": "hard",
+    "starRating": 2.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Santos_Futebol_Clube_logo_%28with_two_stars_and_a_golden_crown%29.svg"
+  },
+  {
+    "id": "flamengo",
+    "name": "Flamengo",
+    "shortName": "FLA",
+    "league": "Brasileirão Série A",
+    "country": "Brazil",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Clube_de_Regatas_do_Flamengo_logo.svg"
+  },
+  {
+    "id": "palmeiras",
+    "name": "Palmeiras",
+    "shortName": "PAL",
+    "league": "Brasileirão Série A",
+    "country": "Brazil",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Sociedade_Esportiva_Palmeiras_logo_%281_red_star%29.svg"
+  },
+  {
+    "id": "boca_juniors",
+    "name": "Boca Juniors",
+    "shortName": "BOC",
+    "league": "Liga Profesional",
+    "country": "Argentina",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Boca_Juniors_logo18.svg"
+  },
+  {
+    "id": "river_plate",
+    "name": "River Plate",
+    "shortName": "RIV",
+    "league": "Liga Profesional",
+    "country": "Argentina",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Club_Atl%C3%A9tico_River_Plate_logo.svg"
+  },
+  {
+    "id": "newcastle_united",
+    "name": "Newcastle United",
+    "shortName": "NEW",
+    "league": "Premier League",
+    "country": "England",
+    "tier": "medium",
+    "starRating": 4.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/8/87/Newcastle_United_FC_2026_crest.svg"
+  },
+  {
+    "id": "aston_villa",
+    "name": "Aston Villa",
+    "shortName": "AVL",
+    "league": "Premier League",
+    "country": "England",
+    "tier": "medium",
+    "starRating": 4.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/9/9a/Aston_Villa_FC_new_crest.svg"
+  },
+  {
+    "id": "west_ham",
+    "name": "West Ham United",
+    "shortName": "WHU",
+    "league": "Premier League",
+    "country": "England",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/c/c2/West_Ham_United_FC_logo.svg"
+  },
+  {
+    "id": "everton",
+    "name": "Everton",
+    "shortName": "EVE",
+    "league": "Premier League",
+    "country": "England",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/7/7c/Everton_FC_logo.svg"
+  },
+  {
+    "id": "brighton",
+    "name": "Brighton & Hove Albion",
+    "shortName": "BHA",
+    "league": "Premier League",
+    "country": "England",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/d/d0/Brighton_and_Hove_Albion_FC_crest.svg"
+  },
+  {
+    "id": "nottingham_forest",
+    "name": "Nottingham Forest",
+    "shortName": "NFO",
+    "league": "Premier League",
+    "country": "England",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/e/e5/Nottingham_Forest_F.C._logo.svg"
+  },
+  {
+    "id": "wolves",
+    "name": "Wolverhampton Wanderers",
+    "shortName": "WOL",
+    "league": "Premier League",
+    "country": "England",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/c/c9/Wolverhampton_Wanderers_FC_crest.svg"
+  },
+  {
+    "id": "leicester",
+    "name": "Leicester City",
+    "shortName": "LEI",
+    "league": "EFL Championship",
+    "country": "England",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/2/2d/Leicester_City_crest.svg"
+  },
+  {
+    "id": "leeds",
+    "name": "Leeds United",
+    "shortName": "LEE",
+    "league": "Premier League",
+    "country": "England",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/5/54/Leeds_United_F.C._logo.svg"
+  },
+  {
+    "id": "southampton",
+    "name": "Southampton",
+    "shortName": "SOU",
+    "league": "EFL Championship",
+    "country": "England",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/c/c9/FC_Southampton.svg"
+  },
+  {
+    "id": "sunderland",
+    "name": "Sunderland",
+    "shortName": "SUN",
+    "league": "Premier League",
+    "country": "England",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/7/77/Logo_Sunderland.svg"
+  },
+  {
+    "id": "blackburn",
+    "name": "Blackburn Rovers",
+    "shortName": "BLB",
+    "league": "EFL Championship",
+    "country": "England",
+    "tier": "hard",
+    "starRating": 2.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/0/0f/Blackburn_Rovers.svg"
+  },
+  {
+    "id": "bolton",
+    "name": "Bolton Wanderers",
+    "shortName": "BOL",
+    "league": "EFL League One",
+    "country": "England",
+    "tier": "hard",
+    "starRating": 2.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/8/82/Bolton_Wanderers_FC_logo.svg"
+  },
+  {
+    "id": "villarreal",
+    "name": "Villarreal CF",
+    "shortName": "VIL",
+    "league": "La Liga",
+    "country": "Spain",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/b/b9/Villarreal_CF_logo-en.svg"
+  },
+  {
+    "id": "valencia",
+    "name": "Valencia CF",
+    "shortName": "VAL",
+    "league": "La Liga",
+    "country": "Spain",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/c/ce/Valenciacf.svg"
+  },
+  {
+    "id": "athletic_bilbao",
+    "name": "Athletic Bilbao",
+    "shortName": "ATH",
+    "league": "La Liga",
+    "country": "Spain",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/9/98/Club_Athletic_Bilbao_logo.svg"
+  },
+  {
+    "id": "real_sociedad",
+    "name": "Real Sociedad",
+    "shortName": "RSO",
+    "league": "La Liga",
+    "country": "Spain",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/f/f1/Real_Sociedad_logo.svg"
+  },
+  {
+    "id": "real_betis",
+    "name": "Real Betis",
+    "shortName": "BET",
+    "league": "La Liga",
+    "country": "Spain",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/2/2f/Real_Betis_2022_logo.svg"
+  },
+  {
+    "id": "celta_vigo",
+    "name": "Celta Vigo",
+    "shortName": "CEV",
+    "league": "La Liga",
+    "country": "Spain",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/1/12/RC_Celta_de_Vigo_logo.svg"
+  },
+  {
+    "id": "mallorca",
+    "name": "RCD Mallorca",
+    "shortName": "MLL",
+    "league": "La Liga",
+    "country": "Spain",
+    "tier": "hard",
+    "starRating": 2.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/e/e0/Rcd_mallorca.svg"
+  },
+  {
+    "id": "deportivo",
+    "name": "Deportivo La Coruña",
+    "shortName": "DEP",
+    "league": "Segunda División",
+    "country": "Spain",
+    "tier": "hard",
+    "starRating": 2.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/5/56/RC_Deportivo_A_Coru%C3%B1a_logo_2026.svg"
+  },
+  {
+    "id": "atalanta",
+    "name": "Atalanta BC",
+    "shortName": "ATA",
+    "league": "Serie A",
+    "country": "Italy",
+    "tier": "medium",
+    "starRating": 4.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/f/f2/Atalanta_BC_new_logo.svg"
+  },
+  {
+    "id": "lazio",
+    "name": "SS Lazio",
+    "shortName": "LAZ",
+    "league": "Serie A",
+    "country": "Italy",
+    "tier": "medium",
+    "starRating": 4.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/c/ce/S.S._Lazio_badge.svg"
+  },
+  {
+    "id": "fiorentina",
+    "name": "ACF Fiorentina",
+    "shortName": "FIO",
+    "league": "Serie A",
+    "country": "Italy",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/ACF_Fiorentina_-_logo_%28Italy%2C_2022%29.svg"
+  },
+  {
+    "id": "bologna",
+    "name": "Bologna FC 1909",
+    "shortName": "BFC",
+    "league": "Serie A",
+    "country": "Italy",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Bologna_F.C._1909_logo.svg"
+  },
+  {
+    "id": "torino",
+    "name": "Torino FC",
+    "shortName": "TOR",
+    "league": "Serie A",
+    "country": "Italy",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/2/2e/Torino_FC_Logo.svg"
+  },
+  {
+    "id": "udinese",
+    "name": "Udinese Calcio",
+    "shortName": "UDI",
+    "league": "Serie A",
+    "country": "Italy",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/c/ce/Udinese_Calcio_logo.svg"
+  },
+  {
+    "id": "sampdoria",
+    "name": "UC Sampdoria",
+    "shortName": "SAM",
+    "league": "Serie B",
+    "country": "Italy",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/d/d2/U.C._Sampdoria_logo.svg"
+  },
+  {
+    "id": "parma",
+    "name": "Parma Calcio 1913",
+    "shortName": "PAR",
+    "league": "Serie A",
+    "country": "Italy",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Logo_Parma_Calcio_1913_%28adozione_2016%29.svg"
+  },
+  {
+    "id": "rb_leipzig",
+    "name": "RB Leipzig",
+    "shortName": "RBL",
+    "league": "Bundesliga",
+    "country": "Germany",
+    "tier": "medium",
+    "starRating": 4.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/0/04/RB_Leipzig_2014_logo.svg"
+  },
+  {
+    "id": "eintracht_frankfurt",
+    "name": "Eintracht Frankfurt",
+    "shortName": "SGE",
+    "league": "Bundesliga",
+    "country": "Germany",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/7/7e/Eintracht_Frankfurt_crest.svg"
+  },
+  {
+    "id": "gladbach",
+    "name": "Borussia Mönchengladbach",
+    "shortName": "BMG",
+    "league": "Bundesliga",
+    "country": "Germany",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Borussia_M%C3%B6nchengladbach_logo.svg"
+  },
+  {
+    "id": "stuttgart",
+    "name": "VfB Stuttgart",
+    "shortName": "VFB",
+    "league": "Bundesliga",
+    "country": "Germany",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/VfB_Stuttgart_1893_Logo.svg"
+  },
+  {
+    "id": "wolfsburg",
+    "name": "VfL Wolfsburg",
+    "shortName": "WOB",
+    "league": "Bundesliga",
+    "country": "Germany",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/VfL_Wolfsburg_logo_2026.svg"
+  },
+  {
+    "id": "koln",
+    "name": "1. FC Köln",
+    "shortName": "KOE",
+    "league": "Bundesliga",
+    "country": "Germany",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/1._FC_Koeln_Logo_2014%E2%80%93.svg"
+  },
+  {
+    "id": "werder_bremen",
+    "name": "Werder Bremen",
+    "shortName": "SVW",
+    "league": "Bundesliga",
+    "country": "Germany",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/SV-Werder-Bremen-Logo.svg"
+  },
+  {
+    "id": "hamburg",
+    "name": "Hamburger SV",
+    "shortName": "HSV",
+    "league": "Bundesliga",
+    "country": "Germany",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Hamburger_SV_logo.svg"
+  },
+  {
+    "id": "schalke",
+    "name": "FC Schalke 04",
+    "shortName": "S04",
+    "league": "2. Bundesliga",
+    "country": "Germany",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/FC_Schalke_04_Logo.svg"
+  },
+  {
+    "id": "lille",
+    "name": "LOSC Lille",
+    "shortName": "LIL",
+    "league": "Ligue 1",
+    "country": "France",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/3/3f/Lille_OSC_2018_logo.svg"
+  },
+  {
+    "id": "nice",
+    "name": "OGC Nice",
+    "shortName": "NIC",
+    "league": "Ligue 1",
+    "country": "France",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/2/2e/OGC_Nice_logo.svg"
+  },
+  {
+    "id": "rennes",
+    "name": "Stade Rennais",
+    "shortName": "REN",
+    "league": "Ligue 1",
+    "country": "France",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/9/9e/Stade_Rennais_FC.svg"
+  },
+  {
+    "id": "lens",
+    "name": "RC Lens",
+    "shortName": "LEN",
+    "league": "Ligue 1",
+    "country": "France",
+    "tier": "medium",
+    "starRating": 3.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/c/cc/RC_Lens_logo.svg"
+  },
+  {
+    "id": "trabzonspor",
+    "name": "Trabzonspor",
+    "shortName": "TRA",
+    "league": "Süper Lig",
+    "country": "Turkey",
+    "tier": "medium",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/d/de/Trabzonspor_Amblem.svg"
+  },
+  {
+    "id": "basaksehir",
+    "name": "İstanbul Başakşehir",
+    "shortName": "IBFK",
+    "league": "Süper Lig",
+    "country": "Turkey",
+    "tier": "hard",
+    "starRating": 2.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/e/e1/%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_logo.svg"
+  },
+  {
+    "id": "goztepe",
+    "name": "Göztepe",
+    "shortName": "GOZ",
+    "league": "Süper Lig",
+    "country": "Turkey",
+    "tier": "hard",
+    "starRating": 2.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/0/07/G%C3%B6ztepe_S.K._logo.svg"
+  },
+  {
+    "id": "bursaspor",
+    "name": "Bursaspor",
+    "shortName": "BUR",
+    "league": "TFF 1. Lig",
+    "country": "Turkey",
+    "tier": "hard",
+    "starRating": 2.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/3/3c/Bursaspor_logo.svg"
+  },
+  {
+    "id": "rangers",
+    "name": "Rangers FC",
+    "shortName": "RAN",
+    "league": "Scottish Premiership",
+    "country": "Scotland",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/4/43/Rangers_FC.svg"
+  },
+  {
+    "id": "olympiacos",
+    "name": "Olympiacos FC",
+    "shortName": "OLY",
+    "league": "Super League Greece",
+    "country": "Greece",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/a/a2/Olympiacos_FC_crest.svg"
+  },
+  {
+    "id": "panathinaikos",
+    "name": "Panathinaikos FC",
+    "shortName": "PAO",
+    "league": "Super League Greece",
+    "country": "Greece",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/8/84/Panathinaikos_F.C._logo.svg"
+  },
+  {
+    "id": "copenhagen",
+    "name": "FC Copenhagen",
+    "shortName": "FCK",
+    "league": "Danish Superliga",
+    "country": "Denmark",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/2/26/FC_Copenhagen_logo.svg"
+  },
+  {
+    "id": "bodo_glimt",
+    "name": "FK Bodø/Glimt",
+    "shortName": "BOD",
+    "league": "Eliteserien",
+    "country": "Norway",
+    "tier": "hard",
+    "starRating": 2.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/8/8d/FK_Bodo_Glimt_logo.svg"
+  },
+  {
+    "id": "dinamo_zagreb",
+    "name": "Dinamo Zagreb",
+    "shortName": "DZG",
+    "league": "Croatian HNL",
+    "country": "Croatia",
+    "tier": "hard",
+    "starRating": 2.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Logo_GNK_Dinamo_Zagreb_%282019%29.svg"
+  },
+  {
+    "id": "red_star",
+    "name": "Crvena Zvezda",
+    "shortName": "CZV",
+    "league": "Serbian SuperLiga",
+    "country": "Serbia",
+    "tier": "hard",
+    "starRating": 2.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/c/c2/Red_Star_Belgrade_crest.svg"
+  },
+  {
+    "id": "anderlecht",
+    "name": "RSC Anderlecht",
+    "shortName": "AND",
+    "league": "Belgian Pro League",
+    "country": "Belgium",
+    "tier": "hard",
+    "starRating": 3.0,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/7/77/R.S.C._Anderlecht.svg"
+  },
+  {
+    "id": "basel",
+    "name": "FC Basel",
+    "shortName": "BAS",
+    "league": "Swiss Super League",
+    "country": "Switzerland",
+    "tier": "hard",
+    "starRating": 2.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/FC_Basel_crest.svg"
+  },
+  {
+    "id": "young_boys",
+    "name": "BSC Young Boys",
+    "shortName": "YB",
+    "league": "Swiss Super League",
+    "country": "Switzerland",
+    "tier": "hard",
+    "starRating": 2.5,
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/BSC_Young_Boys.svg"
+  }
+]

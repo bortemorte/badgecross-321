@@ -1,0 +1,22 @@
+node_modules
+dist
+*.local
+.env*
+__pycache__/
+*.pyc
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+# Never commit club crest files - logos are referenced by external URL only
+*.png
+*.svg
+!public/favicon.svg
+
+# Logs, caches and scratch files
+*.log
+npm-debug.log*
+.cache/
+.vite/
+*.tsbuildinfo
+coverage/
+.claude/

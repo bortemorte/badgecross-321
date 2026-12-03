@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pitch-950: #04130b;
+  --color-pitch-900: #072414;
+  --color-pitch-700: #0f5a32;
+  --color-pitch-500: #1f9d5a;
+  --color-chalk: #f4f7f2;
+  --color-link: #f5c542;
+  --font-display: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #020617;
+  color: #f4f7f2;
+  font-family: var(--font-display);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.stadium-bg {
+  background:
+    radial-gradient(60rem 30rem at 50% -10%, rgba(52, 211, 153, 0.22), transparent 60%),
+    radial-gradient(40rem 25rem at 100% 100%, rgba(16, 185, 129, 0.12), transparent 60%),
+    radial-gradient(40rem 25rem at 0% 100%, rgba(56, 189, 248, 0.08), transparent 60%),
+    linear-gradient(180deg, #020617 0%, #04130b 100%);
+}
+
+.pitch-lines {
+  background-image:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.025) 0 64px, transparent 64px 128px);
+  mask-image: linear-gradient(180deg, transparent, black 40%, black);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.neon-text {
+  text-shadow: 0 0 18px rgba(52, 211, 153, 0.7), 0 0 42px rgba(52, 211, 153, 0.35);
+}
+
+.neon-ring {
+  box-shadow: 0 0 0 1px rgba(52, 211, 153, 0.6), 0 0 24px rgba(52, 211, 153, 0.35);
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 2px;
+}
