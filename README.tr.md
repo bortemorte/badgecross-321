@@ -18,6 +18,13 @@ BadgeCross 321'de iki kulübün armaları ekrana gelir; oyuncular bu iki kulüb�
 - **Mod B ("ekstra zor"):** Ortak oyuncusu olmasa bile rastgele çiftler gelir; ortak oyuncu yoksa o turda kimse puan alamaz.
 - Duyarlı, gece stadyumu temalı arayüz (cam efekti, neon vurgular, Framer Motion), isteğe bağlı ses efektleri ve konfetili podyum.
 
+## Ekran görüntüleri
+
+| | |
+| --- | --- |
+| ![Lobi (koyu)](docs/screenshots/lobby-dark.png) | ![Lobi (açık)](docs/screenshots/lobby-light.png) |
+| ![Oyun ekranı](docs/screenshots/game.png) | ![Tur sonucu](docs/screenshots/round-result.png) |
+
 ---
 
 ## Teknoloji

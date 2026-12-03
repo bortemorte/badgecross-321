@@ -11,6 +11,8 @@ __pycache__/
 *.png
 *.svg
 !public/favicon.svg
+# README screenshots (taken with club crests switched off - see src/config.ts)
+!docs/screenshots/*.png
 
 # Logs, caches and scratch files
 *.log

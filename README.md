@@ -18,6 +18,13 @@ BadgeCross 321 challenges players to link two clubs through the footballers who 
 - **Rule B ("extra hard")** - random pairs even if they share no player; if none exist, nobody can score that round.
 - Responsive night-stadium UI (glassmorphism, neon accents, Framer Motion), optional sound effects, confetti podium.
 
+## Screenshots
+
+| | |
+| --- | --- |
+| ![Lobby (dark)](docs/screenshots/lobby-dark.png) | ![Lobby (light)](docs/screenshots/lobby-light.png) |
+| ![Game screen](docs/screenshots/game.png) | ![Round result](docs/screenshots/round-result.png) |
+
 ---
 
 ## Tech stack
