@@ -1,10 +1,21 @@
 import { useEffect, useState } from 'react'
+import { Moon, Sun } from 'lucide-react'
 import { loadConnections } from './data'
 import Lobby from './components/Lobby'
 import Game, { type GameResult } from './components/Game'
 import SoloGame from './components/SoloGame'
 import Winner from './components/Winner'
 import { newId, type Settings } from './game/engine'
+
+type Theme = 'dark' | 'light'
+
+const readTheme = (): Theme => {
+  try {
+    return localStorage.getItem('theme') === 'light' ? 'light' : 'dark'
+  } catch {
+    return 'dark'
+  }
+}
 
 type View = 'lobby' | 'game' | 'winner'
 
@@ -29,6 +40,17 @@ export default function App() {
   const [gameKey, setGameKey] = useState(0)
   const [data, setData] = useState<'loading' | 'ready' | 'error'>('loading')
   const [attempt, setAttempt] = useState(0)
+  const [theme, setTheme] = useState<Theme>(readTheme)
+  const toggleTheme = () => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme
+    try {
+      localStorage.setItem('theme', theme)
+    } catch {
+      /* storage unavailable */
+    }
+  }, [theme])
 
   useEffect(() => {
     setData('loading')
@@ -46,6 +68,8 @@ export default function App() {
           <Lobby
             initial={settings}
             dataStatus={data}
+            theme={theme}
+            onToggleTheme={toggleTheme}
             onRetry={() => setAttempt((a) => a + 1)}
             onStart={(s) => {
               setSettings(s)
@@ -79,6 +103,14 @@ export default function App() {
             onLobby={() => setView('lobby')}
           />
         )}
+        <button
+          onClick={toggleTheme}
+          aria-label={theme === 'dark' ? 'Gündüz temasına geç' : 'Gece temasına geç'}
+          title={theme === 'dark' ? 'Gündüz Maçı' : 'Gece Maçı'}
+          className="glass fixed right-4 bottom-4 z-40 grid size-11 cursor-pointer place-items-center rounded-full text-slate-300 transition hover:scale-110"
+        >
+          {theme === 'dark' ? <Sun className="size-5" /> : <Moon className="size-5" />}
+        </button>
         <footer className="px-4 pt-2 pb-6 text-center text-[11px] leading-relaxed text-slate-500">
           BadgeCross 321 bağımsız, ticari olmayan bir hayran projesidir; hiçbir kulüp, lig veya organizasyonla bağlantılı
           değildir. Kulüp adları ve armaları ilgili hak sahiplerine aittir. Oyuncu verileri{' '}

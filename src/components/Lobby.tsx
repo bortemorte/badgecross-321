@@ -83,11 +83,15 @@ export default function Lobby({
   onStart,
   dataStatus,
   onRetry,
+  theme,
+  onToggleTheme,
 }: {
   initial: Settings
   onStart: (s: Settings) => void
   dataStatus: 'loading' | 'ready' | 'error'
   onRetry: () => void
+  theme: 'dark' | 'light'
+  onToggleTheme: () => void
 }) {
   const [s, setS] = useState<Settings>(initial)
   const set = <K extends keyof Settings>(k: K, v: Settings[K]) => setS((p) => ({ ...p, [k]: v }))
@@ -103,9 +107,13 @@ export default function Lobby({
   return (
     <div className="mx-auto w-full max-w-3xl space-y-4 px-4 py-8 sm:py-12">
       <motion.header initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} className="text-center">
-        <div className="mx-auto mb-3 inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-4 py-1 text-xs font-bold tracking-widest text-emerald-300 uppercase">
-          <Zap className="size-3.5" /> Gece Maçı Modu
-        </div>
+        <button
+          onClick={onToggleTheme}
+          title="Temayı değiştir"
+          className="mx-auto mb-3 inline-flex cursor-pointer items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-4 py-1 text-xs font-bold tracking-widest text-emerald-300 uppercase transition hover:bg-emerald-400/20"
+        >
+          <Zap className="size-3.5" /> {theme === 'dark' ? 'Gece Maçı' : 'Gündüz Maçı'}
+        </button>
         <h1 className="neon-text text-5xl font-black tracking-tight sm:text-6xl">
           BadgeCross <span className="text-link">321</span>
         </h1>
